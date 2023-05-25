@@ -1,0 +1,1 @@
+Una plantilla interpretable por `sched.it` posee los siguientes datos
