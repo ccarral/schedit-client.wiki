@@ -9,3 +9,6 @@ Es necesario estar familiarizado con los términos utilizados a lo largo de este
 **Materias libres**: Se refiere a las __materias__ que el usuario tiene contempladas como candidatas para inscribir en un ciclo escolar, pero __no__ tiene alguna preferencia sobre algun grupo en específico. E.j, Juan busca inscribir la materia de "Cálculo I" este semestre, pero no tiene alguna preferencia en particular en cuanto a quién la imparte o el horario de la clase.  
 
 **Grupos anclados**: Se refiere a los __grupos__ específicos que el usuario desea inscribir por alguna razón en particular. E.j, Juan busca inscribir la materia "Cálculo I" con el profesor "Osorio" porque le gusta la forma en la que imparte su clase.
+
+**Num. de materias a inscribir**: Dado un número __M__ de materias libres seleccionadas y un número __G__ de grupos anclados seleccionados el número de materias inscribir __N__ será como máximo __M+G__ y como mínimo __G__. Expresado de manera matemática, siempre se cumple que  
+__G <= N <= M + G__
